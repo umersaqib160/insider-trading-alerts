@@ -63,7 +63,27 @@ redistribution start at the Startup plan: $125 per month in the first year, then
 | B. Quiver Startup from day one | $125, later $250 per month | Congress alerts at launch, but the biggest fixed cost before any revenue |
 | C. Read the official House and Senate disclosure sites ourselves | $0, more build work | No vendor licence; House reports are PDFs, so it is fragile and needs upkeep |
 
-Recommended: A, and ask Quiver in writing what the Startup plan allows (alerts to paying users, posts on X).
+Alternatives checked Dec 2026 (prices and terms as published then; see each site before deciding):
+
+| Provider | Cheapest plan with any commercial right | Can paying users see the data? | Notes |
+| --- | --- | --- | --- |
+| [Capitol Trades](https://www.capitoltrades.com) | No public API | — | Scraping it breaks its terms; not an option |
+| [Disclosed Capitol](https://www.disclosedcapitol.com/plans) | $6–30/month, but "licensed for personal use and for news and media use"; other commercial use needs written permission | Only with permission | House + Senate, within minutes; ask them |
+| [Kapitol.ai](https://kapitol.ai/developers) | Starter $29/month, "commercial license" | Not stated in the terms | House + Senate, polled every 90 s; operator not named; ask in writing |
+| [Edgrapi](https://edgrapi.com/pricing) | Growth $149/month (with "Data by Edgrapi" credit) | Yes on Growth and up | House only |
+| [Business Quant](https://businessquant.com/commercial-licensing) | Quote only | Needs a separate licence | House only per its own article |
+| Unusual Whales, AInvest, Quiver Hobbyist/Trader | — | No: personal use only | — |
+| Financial Modeling Prep | Commercial plans priced separately | Unknown (site blocked automated reading) | Ask sales |
+| Official House and Senate sites (option C) | Free | — | House: yearly XML index plus a PDF per report; electronically filed reports are readable text, paper ones are scans. Senate: eFD web pages. About 1–2 days to build, and needs upkeep |
+
+Whatever the source, the data comes from the same government reports, and federal law limits using them "for any
+commercial purpose, other than by news and communications media for dissemination to the general public"
+(Ethics in Government Act, now 5 U.S.C. § 13107). That is why Disclosed Capitol's licence is worded the way it is.
+So the lawyer's answer decides whether paid Congress alerts are allowed at all, and it comes before paying anyone.
+
+Recommended: A now. In parallel, ask the lawyer the Congress question, and ask Kapitol.ai and Disclosed Capitol in
+writing whether their plans cover alerts to paying subscribers and posts on X. If the lawyer says yes and neither
+vendor does, build option C.
 
 **5. The Free plan is not built yet.** The pricing below says Free means 3 names and alerts 24 hours late. The
 app does not enforce either, so today a free user gets what a Pro user pays for. Build the limits before any

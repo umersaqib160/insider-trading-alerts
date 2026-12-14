@@ -52,8 +52,10 @@ there's a year of history.
 `docs/marketing-strategy.md` was brought up to date: a "Where we are" table, five fix-before-launch items, costs,
 copy rules, and a new build order (content before payments). Three findings to remember:
 - **Quiver's $30 and $75 API plans are non-commercial.** Commercial use needs the Startup plan ($125/month in year
-  one, then $250). Recommended: launch with insiders only and add Congress when ~20 Pro members cover it. Owner
-  hasn't decided yet.
+  one, then $250). Owner (Dec 2026): too expensive. Alternatives checked are in the strategy doc, "Fix before
+  launch" #4: Kapitol.ai ($29, display rights unclear), Disclosed Capitol ($6–30, news/media use only), or reading
+  the official House/Senate sites ourselves (free; House PTR PDFs are text). Federal law (5 U.S.C. § 13107) limits
+  commercial use of these reports, so the lawyer's answer comes first. Owner hasn't picked yet.
 - **The Free plan (3 names, alerts 24 hours late) is in the pricing table but not in the code.** Every user
   currently gets unlimited instant alerts. Must be built before public sign-ups.
 - **Price data for "up 30% since" posts is a licensing question** (cheap plans forbid display). Not needed until
